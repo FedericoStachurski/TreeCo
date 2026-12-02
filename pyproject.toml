@@ -54,6 +54,9 @@ treeco-merge-map = "treeco.mapping.treeco_merge_citizen_and_ai_map_cli:main"
 treeco-train-width-species-ENCODER = "treeco.training.training_DBH_species_encoder_cli:main"
 treeco-train-height-with-DBHspecies-tab-ENCODER = "treeco.training.training_height_channels_DBHspecies_classify_cli:main"
 
+treeco-build-allometry-mapping = "treeco.utils.build_allometry_mapping:main"
+treeco-compare-allometry = "treeco.utils.compare_allometry:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["treeco*"]

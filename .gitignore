@@ -35,6 +35,9 @@ notebooks/*.ipynb
 IMAGE_MODELS/
 models/
 figures/
+# Automatically generated allometry mappings
+resources/allometry/treeco_species_mapping_candidate.csv
+
 
 
 # Large ML artifacts
