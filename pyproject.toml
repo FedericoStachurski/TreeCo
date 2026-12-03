@@ -48,6 +48,9 @@ treeco-infer-widths-species = "treeco.inference.infer_widths_species_cli:main"
 treeco-combine-height-width = "treeco.utils.combine_height_width_cli:main"
 treeco-make-map = "treeco.mapping.make_map_cli:main"
 treeco-make-map-SAM-Depth = "treeco.mapping.make_map_SAM_Depth_final_cli:main"
+treeco-make-map-SAM-Depth-v2 = "treeco.mapping.make_map_SAM_Depth_v2_cli:main"
+treeco-carbon-heatmap = "treeco.mapping.plot_carbon_heatmap:main"
+
 treeco-rawdata-make-map = "treeco.mapping.raw_data_make_map_cli:main" 
 treeco-merge-map = "treeco.mapping.treeco_merge_citizen_and_ai_map_cli:main" 
 
@@ -56,6 +59,9 @@ treeco-train-height-with-DBHspecies-tab-ENCODER = "treeco.training.training_heig
 
 treeco-build-allometry-mapping = "treeco.utils.build_allometry_mapping:main"
 treeco-compare-allometry = "treeco.utils.compare_allometry:main"
+
+treeco-compare-dimensions = "treeco.utils.compare_dimensions:main"
+treeco-compare-sequestration = "treeco.utils.compare_sequestration:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

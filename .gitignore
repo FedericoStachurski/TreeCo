@@ -37,6 +37,7 @@ models/
 figures/
 # Automatically generated allometry mappings
 resources/allometry/treeco_species_mapping_candidate.csv
+resources/allometry/treeco_species_mapping_resolved.csv
 
 
 
