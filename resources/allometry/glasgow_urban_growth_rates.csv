@@ -1,0 +1,5 @@
+scientific_name,genus,diameter_growth_cm_yr,diameter_growth_se,diameter_growth_dbh_cm_yr,diameter_growth_dbh_se,height_growth_m_yr,height_growth_se,location,reference
+Acer pseudoplatanus,Acer,0.65,0.090,0.76,0.110,0.26,0.048,Glasgow,Vaz Monteiro et al. 2017 Table 4
+Betula pendula,Betula,1.03,0.093,1.26,0.114,0.60,0.049,Glasgow,Vaz Monteiro et al. 2017 Table 4
+Fraxinus excelsior,Fraxinus,0.78,0.095,0.88,0.117,0.34,0.050,Glasgow,Vaz Monteiro et al. 2017 Table 4
+Quercus robur,Quercus,0.74,0.087,0.86,0.107,0.29,0.046,Glasgow,Vaz Monteiro et al. 2017 Table 4
